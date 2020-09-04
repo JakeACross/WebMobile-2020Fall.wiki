@@ -40,18 +40,32 @@ CSS task 1
 
 2. Find notification icon and move avatar.jpg to the Sourcecode folder.
 <img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/notification%20icon.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/avatar%20move.png">
 
-3. Add cord to display the two images. Make avatar id to keep opacity of avatar.jpg (the others' opacity is 0.7 defined by the nav-bar-opacity class) Screenshot
+3. Add cord to display the two images. Make avatar id to keep opacity of avatar.jpg (the others' opacity is 0.7 defined by the nav-bar-opacity class)
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/display%20image.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/avatar%20id.png">
 
 4. Delete some codes that does not need for the task
 
-5. Take the screenshot of eight history thumbnails from my google home. Screenshot
+5. Take the screenshot of eight history thumbnails from my google home.
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/google%20home.png">
 
-6. Make flex-container class (flex box) and display eight images Screenshot
+6. Make flex-container class (flex box) and display eight images.
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/histories.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20for%20flexbox.png">
 
 This is code
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task1%20code1.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task1%20code2.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task1%20css.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task1%20css2.png">
 
 This is output
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task1%20output.png">
+
+
+
 
 CSS task 2
 
@@ -62,12 +76,17 @@ CSS task 2
 3. Make nine div and set size (w:70px h:70px) and background color to black by CSS file
 
 This is code
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task2%20code.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task2%20css.png">
+
 
 This is output
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/css%20task2%20output.png">
+
 
 
 References 
-
+https://www.w3schools.com/tags/tag_iframe.asp
 
 
 
