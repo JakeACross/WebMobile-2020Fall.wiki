@@ -19,13 +19,18 @@ HTML Task
 
 3. Create button displaying image which contains the link of image
 
-4. Go to youtube and embed video by the tab. Display the video by iframe. Screenshot.
-
+4. Go to youtube and embed video by the tab. Display the video by iframe.
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/embed%20video.png">
  
 
 This is code
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/html%20task%20code.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/html%20task%20code2.png">
+
 
 This is output
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/html%20task%20output.png">
+
 
 
 
