@@ -26,6 +26,39 @@ This is output
 
 
 
+CSS task 1
+
+1. Open source code
+
+2. Find notification icon and move avatar.jpg to the Sourcecode folder. Screenshot
+
+3. Add cord to display the two images. Make avatar id to keep opacity of avatar.jpg (the others' opacity is 0.7 defined by the nav-bar-opacity class) Screenshot
+
+4. Delete some codes that does not need for the task
+
+5. Take the screenshot of eight history thumbnails from my google home. Screenshot
+
+6. Make flex-container class (flex box) and display eight images Screenshot
+
+This is code
+
+This is output
+
+CSS task 2
+
+1. Create cube-shaped color grid html
+
+2. Make flex-container class which is almost same as the flex box made in the previous task. 
+
+3. Make nine div and set size (w:70px h:70px) and background color to black by CSS file
+
+This is code
+
+This is output
+
+
+References 
+
 
 
 
