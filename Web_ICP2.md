@@ -14,6 +14,8 @@ HTML Task
 <img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/create%20index.png">
 
 2. Create headings, paragraphs, unordered lists, ordered lists and two div which are more than four block elements. Then create two span and strong which are four inline elements. 
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/create%20etc.png">
+
 
 3. Create button displaying image which contains the link of image
 
