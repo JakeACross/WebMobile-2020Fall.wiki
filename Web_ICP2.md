@@ -38,7 +38,8 @@ CSS task 1
 
 1. Open source code
 
-2. Find notification icon and move avatar.jpg to the Sourcecode folder. Screenshot
+2. Find notification icon and move avatar.jpg to the Sourcecode folder.
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/notification%20icon.png">
 
 3. Add cord to display the two images. Make avatar id to keep opacity of avatar.jpg (the others' opacity is 0.7 defined by the nav-bar-opacity class) Screenshot
 
