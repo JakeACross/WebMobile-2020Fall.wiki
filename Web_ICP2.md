@@ -25,7 +25,7 @@ HTML Task
 
 This is code
 <img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/html%20task%20code.png">
-<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/html%20task%20code2.png">
+<img src = "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson2/Documentation/html%20task%20code%202.png">
 
 
 This is output
