@@ -9,7 +9,8 @@ Team Id: 5
 Web_ICP3 : RPS game and RWD task
 
 RPS(Rock-Paper-Scissors) game
-html
+
+A. html
 
 1. Create html and javascript file
 
@@ -21,7 +22,30 @@ html
 
 5. Create header to display the result and image to display computer's choice
 
-6. 
+B. javascript
+
+1. Define value using class and id name SSS
+
+2. Create four functions 
+
+* comThink()- get a random integer from 0, 1 or 2 to determine computer's choice
+
+* showCom()- display the image depending on computer's choice. Ex: com chose 0, display rock.png and so on
+
+* converter(number)- modify val user to the number for the next conditions
+
+* judge()- determine the result and change inner-text depending on that
+
+SSS
+
+3. Write main code. Create loop and call function using addEventListener for the three cases
+
+This is code
+
+This is output
+
+
+
 
 
 
