@@ -1,3 +1,16 @@
+All images in the Documentation folder https://github.com/JakeACross/WebMobile-2020Fall/tree/master/2020Fall-Web/Web_Lesson2/Documentation
+
+Name: Jake Cross
+
+Student Id: 8
+
+Team Id: 5
+
+Web_ICP3 : JavaScript task and RWD task
+
+
+
+
 
 Reference
 https://www.w3schools.com/whatis/tryit.asp?font=Lato 
