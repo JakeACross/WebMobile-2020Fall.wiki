@@ -46,8 +46,19 @@ This is output
 
 
 
+RWD task
 
+1. Open starter code and change text in the headings
 
+2. Create class dy(dark yellow) and id lg(light gray) and set colors in css file SSS
+
+3. Go to the link and notice the font style 'Lato' SSS
+
+4. Add font family link in head SSS
+
+5. Create class container, row and col-lg(set for large screen) for RWD
+
+6. Make the middle big image <strong>responsive image<strong> SSS
 
 
 
