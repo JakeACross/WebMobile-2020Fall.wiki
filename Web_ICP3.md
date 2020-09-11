@@ -60,6 +60,14 @@ RWD task
 
 6. Make the middle big image <strong>responsive image<strong> SSS
 
+7. Change the four small image size to display the images in one row and styles to align center (below texts also)
+
+8. replace all images and links
+
+This is code
+
+This is output
+
 
 
 
