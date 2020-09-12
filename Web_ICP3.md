@@ -58,7 +58,7 @@ RWD task
 
 5. Create class container, row and col-lg(set for large screen) for RWD
 
-6. Make the middle big image <strong>responsive image<strong> SSS
+6. Create horizontal rule and make the middle big image <strong>responsive image<strong> SSS
 
 7. Change the four small image size to display the images in one row and styles to align center (below texts also) SSS
 
@@ -111,5 +111,7 @@ This is output
 Reference
 
 https://www.w3schools.com/whatis/tryit.asp?font=Lato
+
+https://www.w3schools.com/tags/tag_hr.asp
 
 https://www.w3schools.com/tags/tag_hn.asp
