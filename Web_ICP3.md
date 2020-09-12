@@ -71,14 +71,19 @@ RWD task
 6. Create horizontal rule and make the middle big image <strong>responsive image<strong>
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson3/Documentation/RWD%20SSS/bimage.png">
 
+
+
+
 7. Change the four small image size to display the images in one row and styles to align center (below texts also)
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson3/Documentation/RWD%20SSS/4images.png">
 
 8. Replace images and links
 
-This is code
+This html code
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson3/Documentation/RWD%20SSS/RWDhtml.png">
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson3/Documentation/RWD%20SSS/RWDhtml2.png">
+
+This css code
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson3/Documentation/RWD%20SSS/RWDcss.png">
 
 This is output
