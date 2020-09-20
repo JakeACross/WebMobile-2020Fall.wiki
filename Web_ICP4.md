@@ -44,14 +44,32 @@ This is output
 
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/table.png">
 
-4. In 'script.js', delete some codes in main and add them to getGtHub function. Now the function can call showUser and noSuchUser function.
+4. In 'script.js', delete some codes in the main statement and add them to getGtHubInfo function. Now the function can call showUser and noSuchUser function.
 
 5. All functions are already defined, so I just wrote some codes in it.
-*
+* getGithubInfo(user): create XMLHttpRequest object, open and send. Also create onload which calls each function depending on conditions
 
-*
+* showUser(user): write several codes which change contents in 'index.html'
 
-*
+* noSuchUser(user): just add alert
+
+This is javascript 
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find3.png">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find4.png">
+
+This is html
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find1.png">
+
+Source codes
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find2.png">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find5.png">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find6.png">
+
+This is output
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find_output.png">
 
 
 
@@ -59,8 +77,10 @@ This is output
 
 ### Reference 
 
-Sai Krishna Chilukuri: scznc@mail.umkc.edu
+Sai Krishna Chilukuri (teammate worked with): scznc@mail.umkc.edu
+
+https://www.w3schools.com/html/html_tables.asp
 
 https://developer.mozilla.org/ja/docs/Web/API/XMLHttpRequest/responseText
 
-https://www.w3schools.com/html/html_tables.asp
+https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onload
