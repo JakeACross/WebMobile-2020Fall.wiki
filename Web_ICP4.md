@@ -69,7 +69,7 @@ Source codes
 
 This is output
 
-<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/find_output.png">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson4/Documentation/SSS/finder_output.png">
 
 
 
