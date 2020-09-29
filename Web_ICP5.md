@@ -60,17 +60,13 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/output.png">
 
-
-
-
-
-
-
-
-
 ### Count Down Timer
 
+1. Copy the folder used for the previous task
 
+2. Copy the source code in the link which is provided in the class. CSS is exactly same as 
+
+3. 
 
 
 
@@ -80,10 +76,14 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 ### Reference 
 
+**Provided in the class**
+
+ToDo: https://www.freecodecamp.org/news/learn-how-to-create-your-first-angular-app-in-20-min-146201d9b5a7/
+
+Timer: https://codepen.io/karlo-stekovic/pen/OajKVK
+
+**From web search**
+
 https://www.w3schools.com/howto/howto_js_todolist.asp
-
-https://codepen.io/karlo-stekovic/pen/OajKVK
-
-https://www.freecodecamp.org/news/learn-how-to-create-your-first-angular-app-in-20-min-146201d9b5a7/
 
 https://medium.com/@ndreznotanto/a-realtime-clock-application-with-angular-9-interval-6ab8b6c3e4d2
