@@ -8,7 +8,26 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 # Web_ICP5 : To Do List and Count Down Timer
 
+### Install
+
+1. Install node.js SSS
+
+2. Open terminal and command '**strong>sud** npm install -g @angular/cli' to install angular cli SSS
+
 ### To Do List
+
+1. Download and open source codes. Install library by 'npm install'
+
+2. Put CDN and link on index.html
+
+
+
+
+
+
+
+
+
 
 ### Count Down Timer
 
