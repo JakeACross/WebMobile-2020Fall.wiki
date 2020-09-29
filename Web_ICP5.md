@@ -10,9 +10,15 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 ### Install
 
-1. Install node.js SSS
+1. Install node.js
 
-2. Open terminal and command '**strong>sud** npm install -g @angular/cli' to install angular cli SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/node.png">
+
+2. Open terminal and command '**sudo** npm install -g @angular/cli' to install angular cli
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/install.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/ver.png">
 
 ### To Do List
 
@@ -20,6 +26,39 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 2. Put CDN and link on index.html
 
+3. Create three functions in app.componet.ts
+
+* submitNewItem: Push value to the array. Otherwise, display message
+
+* completeItem: Add class to value (the class contain specific text decoration style in css)
+
+* deleteItem: Iterate through and delete item (=== value) from the array
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/func.png">
+
+4. Add statement and event listener to app.componet.html such as '(click)'
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/event.png">
+
+5. Edit app.component.css for design 
+
+**HTML**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/html.png">
+
+**CSS**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/css1.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/css2.png">
+
+**Typescript**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/ts.png">
+
+**This is output**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/output.png">
 
 
 
