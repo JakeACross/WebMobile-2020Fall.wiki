@@ -6,7 +6,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 # Team Id: 5
 
-# Web_ICP3 : Hover and Github finder task
+# Web_ICP4 : Hover and Github finder task
 
 ### Hover
 
