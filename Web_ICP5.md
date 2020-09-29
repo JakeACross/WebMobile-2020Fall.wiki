@@ -6,9 +6,9 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 # Team Id: 5
 
-# Web_ICP5 : Hover and Github finder task
+# Web_ICP5 : To Do List and Count Down Timer
 
-### ToDo List
+### To Do List
 
 
 
