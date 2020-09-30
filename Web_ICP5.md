@@ -40,7 +40,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/ToDo/event.png">
 
-5. Edit app.component.css for design 
+5. Add comments and edit app.component.css for design 
 
 **HTML**
 
@@ -64,9 +64,45 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 1. Copy the folder used for the previous task
 
-2. Copy the source code in the link which is provided in the class. CSS is exactly same as 
+2. Copy the source code in the link which is provided in the class. CSS is exactly same as the sample code
 
-3. 
+3. Set startTimer for global variable and create two functions
+
+* clacTime: At first, terminate timer then check if the value (date) is consistent. If any, plug 1-1-2020 to the value. Finally call updateTimer function
+
+* updateTimer: update and display innerHTML every one second until the clock time reaches the inputed date. If it does, terminate the timer and change innerHTML to 'DONE'
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/func.png">
+
+4. Add statement and event listener to app.componet.html such as '(change)'
+
+5. Add comments
+
+**HTML**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/html.png">
+
+**CSS**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/css1.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/css2.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/css3.png">
+
+**Typescript**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/ts.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/ts2.png">
+
+**This is output**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/output.png">
+
+
+
+
 
 
 
