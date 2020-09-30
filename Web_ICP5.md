@@ -92,7 +92,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 **Typescript**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/ts.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/ts1.png">
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson5/Documentation/Timer/ts2.png">
 
