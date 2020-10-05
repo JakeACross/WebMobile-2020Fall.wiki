@@ -20,8 +20,37 @@ SSS
 
 1. Download the source code and install the library by 'npm install'
 
+2. Check url and see their json data to make sure how I can access each value
 
+SSS
 
+3. Open search-recipe.component.ts file and follow the instruction
+
+4. Create two HTTP request by using observables under getVenues function
+
+* A URL for EDAMAM just contains recipe.value
+
+SSS
+
+* A URL for foursquare contains position.value and recipe.value
+
+SSS
+
+5. Push each recipe data to recipeList and venue data to venueList which are connected to values in html by string interpolation
+
+6. Change UI (home.component.css, search-recipe.component.css, and search-recipe.component.html files)
+
+**home.component.html**
+
+**home.component.css**
+
+**search-recipe.component.html**
+
+**search-recipe.component.css**
+
+**search-recipe.component.ts**
+
+**This is output**
 
 
 
