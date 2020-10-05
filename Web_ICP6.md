@@ -69,7 +69,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 **This is output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson6/Documentation/out.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson6/Documentation/out1.png">
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson6/Documentation/out2.png">
 
