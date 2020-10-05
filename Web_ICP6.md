@@ -18,7 +18,7 @@ SSS
 
 ### Coding
 
-1. Download source code and install library by 'npm install'
+1. Download the source code and install the library by 'npm install'
 
 
 
