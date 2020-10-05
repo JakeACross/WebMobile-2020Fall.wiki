@@ -8,7 +8,17 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 # Web_ICP6 : Find Recipes and Restaurants App
 
-### Install
+### Create Account
+
+1. Go to [FourSquare](https://foursquare.com) and [EDAMAM](https://developer.edamam.com) and create account
+
+2. Get ID and KEY 
+
+SSS
+
+### Coding
+
+1. Download source code and install library by 'npm install'
 
 
 
