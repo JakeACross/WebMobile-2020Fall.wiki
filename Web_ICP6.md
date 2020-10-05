@@ -42,6 +42,8 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 6. Change UI (home.component.css, search-recipe.component.css, and search-recipe.component.html files)
 
+7. Add comments
+
 **home.component.html**
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson6/Documentation/homehtml.png">
