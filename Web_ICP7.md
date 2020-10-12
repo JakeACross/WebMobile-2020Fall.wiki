@@ -15,4 +15,6 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 https://www.youtube.com/watch?v=rPqRyYJmx2g
 
-https://www.geeksforgeeks.org/mongoose-findbyidanddelete-function/
+https://www.geeksforgeeks.org/mongoose-findbyidandupdate-function/?ref=lbp
+
+https://www.geeksforgeeks.org/mongoose-findbyidandremove-function/
