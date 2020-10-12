@@ -14,3 +14,5 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 ### Reference
 
 https://www.youtube.com/watch?v=rPqRyYJmx2g
+
+https://www.geeksforgeeks.org/mongoose-updatemany-function/?ref=lbp
