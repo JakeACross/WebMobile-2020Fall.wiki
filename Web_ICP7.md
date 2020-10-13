@@ -48,7 +48,9 @@ SSS
 
 5. Add comments
 
-6. For Node.js ver12, type **npm install node-sass** before running **npm install command**. Type **npm run start** Go to [http://localhost:3000/](http://localhost:3000/)
+6. For Node.js v12, type **npm install node-sass** before running **npm install command**. 
+
+7. Run **npm run start** Go to [http://localhost:3000/](http://localhost:3000/)
 
 **Edited codes**
 
