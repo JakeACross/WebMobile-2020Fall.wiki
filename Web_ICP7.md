@@ -11,6 +11,21 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 ### Installation
 
 1. Go to [MongoDB Installation page (MacOS)](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+
+2. Set up Homebrew which is essential to install MongoDB to MacOS device
+
+* Open terminal and type **/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"**
+
+* Then type **brew tap mongodb/brew**
+
+* Type **brew install mongodb-community@4.4**. The device start installing MongoDB 4.4
+
+3. Type **brew services _start_ mongodb-community@4.4** in order to start MongoDB (change _start_ to _stop_ when you want to stop it).
+
+
+
+
+
 ### Coding
 
 
