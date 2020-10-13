@@ -14,7 +14,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 2. Set up Homebrew which is an essential package to install MongoDB to MacOS device
 
-SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/b.png">
 
 * Open terminal
 
@@ -28,11 +28,11 @@ SSS
 
 4. Create free MongoDB Atlas Cluster
 
-SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/clu.png">
 
 5. Download MongoDB Compass from [here](https://www.mongodb.com/try/download/compass) and connect it to the cluster
 
-SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/compass.png">
 
 ### Coding
 
@@ -40,7 +40,7 @@ SSS
 
 2. Add some codes to book.js. Use findByIdAndUpdate to update and findByIdAndRemove to delete the book information
 
-SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/book.png">
 
 3. Add codes to book-edit.component.html file. Most of the codes are almost same as book-create.component.html. Just add ngModel shows the data as placeholder which user input. The input is changed to new user input below the input node
 
@@ -50,7 +50,7 @@ SSS
 
 * onFormSubmit(form: NgForm): Just update book information
 
-SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/func.png">
 
 5. Change UI and add comments
 
@@ -60,7 +60,25 @@ SSS
 
 **Edited codes**
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/1.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/2.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/3.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/4.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/5.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/6.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/7.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/8.png">
+
 **Output**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/out.png">
 
 ### Reference
 
