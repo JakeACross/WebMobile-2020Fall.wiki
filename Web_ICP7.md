@@ -16,7 +16,9 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 SSS
 
-* Open terminal and type **/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"**
+* Open terminal
+
+* Run **/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"**
 
 * Then type **brew tap mongodb/brew**
 
