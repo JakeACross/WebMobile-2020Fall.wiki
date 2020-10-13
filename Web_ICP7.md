@@ -34,6 +34,8 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/compass.png">
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/connect.png">
+
 ### Coding
 
 1. Download source codes
@@ -78,7 +80,11 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 **Output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/out.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/out1.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/out2.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Web/Web_Lesson7/Documentation/out3.png">
 
 ### Reference
 
