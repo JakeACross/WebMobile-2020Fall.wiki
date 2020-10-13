@@ -12,7 +12,9 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 1. Go to [MongoDB Installation page (MacOS)](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
 
-2. Set up Homebrew which is essential to install MongoDB to MacOS device
+2. Set up Homebrew which is an essential package to install MongoDB to MacOS device
+
+SSS
 
 * Open terminal and type **/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"**
 
@@ -20,16 +22,35 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 * Type **brew install mongodb-community@4.4**. The device start installing MongoDB 4.4
 
-3. Type **brew services _start_ mongodb-community@4.4** in order to start MongoDB (change _start_ to _stop_ when you want to stop it).
+3. Type **brew services _start_ mongodb-community@4.4** in order to start MongoDB (change _start_ to _stop_ when you want to stop it)
 
+4. Create free MongoDB Atlas Cluster
 
+SSS
 
+5. Download MongoDB Compass from here and connect it to the cluster
 
+SSS
 
 ### Coding
 
+1. Download source codes
 
+2. Add some codes to 'book.js'. Use findByIdAndUpdate to update and findByIdAndRemove to delete the book information
 
+SSS
+
+3. Add codes to 'book-edit.component.html' and 'book-edit.component.ts'
+
+4. Change UI
+
+5. Add comments
+
+6. For Node.js ver12, type **npm install node-sass** before running **npm install command**. Type **npm run start** Go to [http://localhost:3000/](http://localhost:3000/)
+
+**Edited codes**
+
+**Output**
 
 ### Reference
 
