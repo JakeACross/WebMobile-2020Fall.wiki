@@ -30,7 +30,7 @@ SSS
 
 SSS
 
-5. Download MongoDB Compass from here and connect it to the cluster
+5. Download MongoDB Compass from [here](https://www.mongodb.com/try/download/compass) and connect it to the cluster
 
 SSS
 
@@ -38,15 +38,21 @@ SSS
 
 1. Download source codes
 
-2. Add some codes to 'book.js'. Use findByIdAndUpdate to update and findByIdAndRemove to delete the book information
+2. Add some codes to book.js. Use findByIdAndUpdate to update and findByIdAndRemove to delete the book information
 
 SSS
 
-3. Add codes to 'book-edit.component.html' and 'book-edit.component.ts'
+3. Add codes to book-edit.component.html file. Most of the codes are almost same as book-create.component.html. Just add ngModel shows the data as placeholder which user input. The input is changed to new user input below the input node
 
-4. Change UI
+4. Add codes to book-edit.component.ts file. Declare global value bookForm and object book. Create two functions which are ngOnInit and onFormSubmit
 
-5. Add comments
+* ngOnInit(): Assign the value (book info) to the object members and get book information
+
+* onFormSubmit(form: NgForm): Just update book information
+
+SSS
+
+5. Change UI and add comments
 
 6. For Node.js v12, type **npm install node-sass** before running **npm install command**. 
 
