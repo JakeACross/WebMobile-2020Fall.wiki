@@ -19,20 +19,38 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 ### Coding
 
 1. Create a new project
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/demo.png">
 
 2. Create new activity named **Home**
 
 3. By following description, write codes on java files and design the layouts. Give IDs to each node and set onclik value for buttons
 
 4. Download images and move to the **drawable** folder. Edit the layout
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/image.png">
 
 5. Run the codes on Vysor and improve
 
 **Edited codes**
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/c.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/c2.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/c3.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/c4.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/c5.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/c6.png">
+
 **Output**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/out1.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/out2.png">
 
 ### Reference
 
