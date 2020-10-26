@@ -25,7 +25,7 @@ SSS
 
 3. By following description, write codes on java files and design the layouts. Give IDs to each node and set onclik value for buttons
 
-4. Download images and move to **drawable**. Edit the layout
+4. Download images and move to the **drawable** folder. Edit the layout
 SSS
 
 5. Run the codes on Vysor and improve
