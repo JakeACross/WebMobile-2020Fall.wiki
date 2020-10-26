@@ -48,9 +48,9 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 **Output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/out1.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/out1.png" width="400" heigh="400">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/out2.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson1/Documentation/out2.png" width="400" heigh="400">
 
 ### Reference
 
