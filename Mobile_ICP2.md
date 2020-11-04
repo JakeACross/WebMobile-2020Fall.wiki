@@ -18,7 +18,9 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 4. Download images and move to the **drawable** folder. Create icon by **image asset** and set it as an app icon by AndroidManifiest.xml
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/asset.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/asset.png" width="800" heigh="800">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output.png" width="300" heigh="300">
 
 5. Create two buttons and their classes for onClick
 
@@ -56,13 +58,11 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 **Output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output.png" width="500" heigh="500">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output1.png" width="400" heigh="400">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output1.png" width="500" heigh="500">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output2.png" width="400" heigh="400">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output2.png" width="500" heigh="500">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output3.png" width="500" heigh="500">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output3.png" width="400" heigh="400">
 
 ### Reference
 
