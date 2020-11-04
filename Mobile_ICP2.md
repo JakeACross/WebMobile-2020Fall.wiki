@@ -14,7 +14,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 3. Update toppings. Delete chocolate and whip cream then add pepperoni, tomatoes, mushrooms, and onion. The code related chocolate and whip cream now mentions the four new toppings
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/topping.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/topping.png" width="400" heigh="400">
 
 4. Download images and move to the **drawable** folder. Create icon by **image asset** and set it as an app icon by AndroidManifiest.xml
 
@@ -22,7 +22,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 5. Create two buttons and their classes for onClick
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/class.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/class.png" width="800" heigh="800">
 
 * Summary: it has onClick attribute 'seeSummary'. If it is clicked, call class seeSummary. seeSummary has new intent which has path and send string to summary_activity in order to display user order on the activity
 
@@ -56,21 +56,13 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 **Output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output.png" width="500" heigh="500">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out1.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output1.png" width="500" heigh="500">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out2.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output2.png" width="500" heigh="500">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out3.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out4.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out5.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out6.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/out7.png">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson2/Documentation/output3.png" width="500" heigh="500">
 
 ### Reference
 
