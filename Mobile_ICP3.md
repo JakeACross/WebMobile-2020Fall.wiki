@@ -12,11 +12,11 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 2. Add a permission on **AndroidManifest.xml**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson3/Documentation/pm.png" width="300" heigh="300">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson3/Documentation/pm.png" width="500" heigh="500">
 
 3. Create new Intent to jump to the url
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson3/Documentation/intent.png" width="300" heigh="300">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson3/Documentation/intent.png" width="500" heigh="500">
 
 4. Create a URL and make a GET request to it. Read from the Url Connection and store it as a String **jsonResponse**
 
