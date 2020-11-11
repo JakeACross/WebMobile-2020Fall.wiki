@@ -14,7 +14,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson3/Documentation/pm.png" width="700" heigh="700">
 
-3. Create new Intent to jump to the url
+3. Create new Intent to jump to the url on **EarthquakeActivity**
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson3/Documentation/intent.png" width="700" heigh="700">
 
