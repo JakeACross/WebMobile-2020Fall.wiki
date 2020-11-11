@@ -20,7 +20,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 4. Create a URL and make a GET request to it. Read from the Url Connection and store it as a String **jsonResponse**
 
-5. Parse the jsonResponse and create am JSONArray to access "mag"(double), "place"(String), "time"(long), "url"(String) for every earth quake and create corresponding Earthquake objects with them. Add each earthquake object to the list(earthquakes) and return it.
+5. Parse the jsonResponse and create a JSONArray to access "mag"(double), "place"(String), "time"(long), "url"(String) for every earth quake and create corresponding Earthquake objects with them. Add each earthquake object to the list(earthquakes) and return it.
 
 6. Add comments
 
