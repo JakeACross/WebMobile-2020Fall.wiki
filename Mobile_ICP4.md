@@ -1,0 +1,1 @@
+https://4.bp.blogspot.com/-cC8ybC_4nUg/VGX8pO9cLhI/AAAAAAAApKQ/ZToS-DsItD4/s400/smartphone.png
