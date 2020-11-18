@@ -24,17 +24,20 @@ SSS
 * LocationActivity: display google map with a user's current location. It uses LocationPermission and FusedLocationProviderClient in order to get the user current location information
 SSS
 
-* CameraActivity: 
+* CameraActivity: call camera and display the taken image by using **CAMERA_REQ = 01** instead of TAKE_PHOTOCODE
+SSS
 
-* AudioRecordingActivity: 
+* AudioRecordingActivity: it has four functions which are start and stop recording and playing
+SSS
 
-* StorageActivity: 
+* StorageActivity: it accept user's input text anytime, but output entire texts that the user input
+SSS
 
 6. Change UI design and add comments
 
 7. Run the codes on Vysor and improve
 
-**.java**
+**The four activities's java file**
 
 
 **Output**
