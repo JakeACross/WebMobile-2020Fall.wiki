@@ -8,17 +8,28 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 # Mobile_ICP4 : Android Hardware
 
-1. Download source codes
+1. Create new activity and paste source codes
 
 2. Add a permission on **AndroidManifest.xml**
+SSS
 
-3. Create new Intent to jump to the url on **EarthquakeActivity.java**
+3. Create new icon and set it as a new icon
+SSS
 
-4. Create a URL and make a GET request to it. Read from the Url Connection and store it as a String **jsonResponse**
+4. Create a project and get API key for a google map activity at Google API Console. The image is in Japanese
+SSS
 
-5. Parse the jsonResponse and create a JSONArray to access "mag"(double), "place"(String), "time"(long), "url"(String) for every earth quake and create corresponding Earthquake objects with them. Add each earthquake object to the list(earthquakes) and return it.
+5. Create new four activities which are **LocationActivity, CameraActivity, AudioRecordingActivity, and StorageActivity**. They are doing almost same things as the sample codes, but their codes are quite different since the sample codes are really old
 
-6. Add comments
+*LocationActivity: 
+
+*CameraActivity: 
+
+*AudioRecordingActivity: 
+
+*StorageActivity: 
+
+6. Change UI design and add comments
 
 7. Run the codes on Vysor and improve
 
@@ -31,6 +42,10 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 
 ### Reference
+
+Codes:
+
+https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderClient
 
 Images:
 
