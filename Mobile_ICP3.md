@@ -6,7 +6,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 # Team Id: 5
 
-# Mobile_ICP2 : Earthquake App
+# Mobile_ICP3 : Earthquake App
 
 1. Download source codes
 
