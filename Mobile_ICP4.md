@@ -11,27 +11,34 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 1. Create new activity and paste source codes
 
 2. Add a permission on **AndroidManifest.xml**
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/permit.png" width="700" heigh="700">
 
 3. Create new icon and set it as a new icon
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/icon.png" width="500" heigh="500">
 
 4. Create a project and get API key for a google map activity at Google API Console. The image is in Japanese
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/api.png" width="700" heigh="700">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/key.png" width="700" heigh="700">
 
 5. Create new four activities which are **LocationActivity, CameraActivity, AudioRecordingActivity, and StorageActivity**. They are doing almost same things as the sample codes, but their codes are quite different since the sample codes are really old
 
 * LocationActivity: display google map with a user's current location. It uses LocationPermission and FusedLocationProviderClient in order to get the user current location information
-SSS
 
-* CameraActivity: call camera and display the taken image by using **CAMERA_REQ = 01** instead of TAKE_PHOTOCODE
-SSS
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/f1.png" width="700" heigh="700">
+
+* CameraActivity: call camera and display the taken image by using **CAMERA_REQ = 01** instead of TAKE_PHOTO_CODE
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/f2.png" width="700" heigh="700">
 
 * AudioRecordingActivity: it has four functions which are start and stop recording and playing
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/f3.png" width="700" heigh="700">
 
 * StorageActivity: it accept user's input text anytime, but output entire texts that the user input
-SSS
 
 6. Change UI design and add comments
 
@@ -39,10 +46,31 @@ SSS
 
 **The four activities's java file**
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/loc.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/loc2.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/loc3.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/cam.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/ar.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/ar2.png">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/st.png">
 
 **Output**
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out.png" width="300" heigh="300">
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out2.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out3.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out4.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out5.png" width="300" heigh="300">
 
 
 ### Reference
