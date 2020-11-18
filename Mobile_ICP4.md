@@ -21,13 +21,13 @@ SSS
 
 5. Create new four activities which are **LocationActivity, CameraActivity, AudioRecordingActivity, and StorageActivity**. They are doing almost same things as the sample codes, but their codes are quite different since the sample codes are really old
 
-*LocationActivity: 
+* LocationActivity: 
 
-*CameraActivity: 
+* CameraActivity: 
 
-*AudioRecordingActivity: 
+* AudioRecordingActivity: 
 
-*StorageActivity: 
+* StorageActivity: 
 
 6. Change UI design and add comments
 
