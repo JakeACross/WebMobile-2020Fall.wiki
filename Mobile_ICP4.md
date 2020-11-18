@@ -21,7 +21,8 @@ SSS
 
 5. Create new four activities which are **LocationActivity, CameraActivity, AudioRecordingActivity, and StorageActivity**. They are doing almost same things as the sample codes, but their codes are quite different since the sample codes are really old
 
-* LocationActivity: 
+* LocationActivity: display google map with a user's current location. It uses LocationPermission and FusedLocationProviderClient in order to get the user current location information
+SSS
 
 * CameraActivity: 
 
