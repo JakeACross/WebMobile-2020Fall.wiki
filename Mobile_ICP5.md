@@ -81,9 +81,9 @@ SSS
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/out2.png" width="200" heigh="200">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real2.png" width="700" heigh="700">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real2.png" width="650" heigh="650">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real3.png" width="800" heigh="800">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real3.png" width="650" heigh="650">
 
 
 ### Reference
