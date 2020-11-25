@@ -31,6 +31,7 @@ SSS
 
 **Codes**
 
+
 **Output**
 
 ### Firebase
@@ -57,10 +58,28 @@ SSS
 
 5. Run the codes on Vysor and improve
 
-
 **Codes**
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/code1.png" width="700" heigh="700">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/code2.png" width="700" heigh="700">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/code3.png" width="700" heigh="700">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/code4.png" width="700" heigh="700">
+
 **Output**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/out1.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real1.png" width="700" heigh="700">
+
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/out2.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real2.png" width="700" heigh="700">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/real3.png" width="700" heigh="700">
 
 
 ### Reference
