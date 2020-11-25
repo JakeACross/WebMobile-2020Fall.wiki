@@ -52,15 +52,15 @@ SSS
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/Firebase/up.png" width="800" heigh="800">
 
-5. Create delete function and logout function. Also each button is created for calling the functions
+5. Create a delete and logout button to **activity_home.xml**
 
-* delete: delete user's record (name and phone number)
+6. Create delete function and logout function. Also add onClickListener for the function
 
-* log out: get back to the login page
+* **delete**: it deletes user's record (name and phone number)
 
-4. Add onClickListener for the function
+* **log out**: it gets back to the login page
 
-5. Run the codes on Vysor and improve
+7. Run the codes on Vysor and improve
 
 **Codes**
 
