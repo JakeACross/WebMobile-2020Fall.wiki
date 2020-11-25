@@ -13,41 +13,54 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 ### SQLite
 
-1. 
+1. Understand how the control flows from source code to UI
 
-### Firebase
+2. Create a delete button to **activity_employee.xml** and **activity_employer.xml** then update button to activity_employee.xml
+SSS
 
-1. 
+3. Create delete function and update function
 
+* delete: get name as input and if the name matches the data on the database, delete it
 
+* update: get name as input and if the name matches the data on the database, update the other information (e.g. date)
+SSS
 
-**The four activities's java file**
+4. Add onClickListener for the function
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/loc.png">
+5. Run the codes on Vysor and improve
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/loc2.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/loc3.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/cam.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/ar.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/ar2.png">
-
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/st.png">
+**Codes**
 
 **Output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out.png" width="300" heigh="300">
+### Firebase
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out2.png" width="300" heigh="300">
+1. Understand how the control flows from source code to UI
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out3.png" width="300" heigh="300">
+2. By following the instruction, create a project on Firebase and add email authentication and Realtime database
+SSS
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out4.png" width="300" heigh="300">
+3. Download and paste the google-services.json file to the project’s app folder
+SSS
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson4/Documentation/out5.png" width="300" heigh="300">
+4. Edit update function on HomeActivity.java file. Make **User user** to global variable in order to increase accessibility from each function. Now the function can work for front-end by updating Textview
+SSS
+
+5.  Create delete function and logout function. Also each button is created for calling the functions
+
+* delete: delete user's record (name and phone number)
+
+* log out: get back to the login page
+SSS
+
+4. Add onClickListener for the function
+
+5. Run the codes on Vysor and improve
+
+
+**Codes**
+
+**Output**
 
 
 ### Reference
