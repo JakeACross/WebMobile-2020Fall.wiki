@@ -16,14 +16,16 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 1. Understand how the control flows from source code to UI
 
 2. Create a delete button to **activity_employee.xml** and **activity_employer.xml** then update button to activity_employee.xml
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/button.png" width="800" heigh="800">
 
 3. Create delete function and update function
 
 * delete: get name as input and if the name matches the data on the database, delete it
 
 * update: get name as input and if the name matches the data on the database, update the other information (e.g. date)
-SSS
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/func.png" width="800" heigh="800">
 
 4. Add onClickListener for the function
 
@@ -31,8 +33,21 @@ SSS
 
 **Codes**
 
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/code1.png" width="800" heigh="800">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/code2.png" width="800" heigh="800">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/code3.png" width="800" heigh="800">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/code4.png" width="800" heigh="800">
 
 **Output**
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/out1.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQlite/out2.png" width="300" heigh="300">
+
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/out3.png" width="300" heigh="300">
 
 ### Firebase
 
