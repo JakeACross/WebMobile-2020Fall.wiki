@@ -45,7 +45,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/out1.png" width="300" heigh="300">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQlite/out2.png" width="300" heigh="300">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/out2.png" width="300" heigh="300">
 
 <img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson5/Documentation/SQLite/out3.png" width="300" heigh="300">
 
