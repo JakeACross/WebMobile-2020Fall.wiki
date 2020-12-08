@@ -12,22 +12,24 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 2. Add some variables and statements about tts in **onCreate**
 
-3. Add some conditions to **OnActivityResult** in order to response certain user speech. Write codes to get user's name by string index
+3. In **OnActivityResult**, add some conditions in order to response certain user speech and write codes to get user's name by string index
 
 4. Run the codes on Vysor and improve
 
+5. Add comments
+
 **Codes**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/code1.png" width="800" heigh="800">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/code1.png" width="600" heigh="600">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/code2.png" width="800" heigh="800">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/code2.png" width="600" heigh="600">
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/code3.png" width="800" heigh="800">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/code3.png" width="600" heigh="600">
 
 
 **Output**
 
-<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/output.png" width="200" heigh="200">
+<img src= "https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson6/Documentation/output.png" width="300" heigh="300">
 
 ### Reference
 
