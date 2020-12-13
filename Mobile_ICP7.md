@@ -30,7 +30,7 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 9. Add comments
 
-10. Select Build → Generate Signed APK(Android Packaging Kit) from Android Studio to create APK file and mention all details
+10. **Select Build → Generate Signed APK**(Android Packaging Kit) from Android Studio to create APK file and mention all details
 
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/apk1.png" width="300" heigh="300">
 
@@ -44,15 +44,15 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 
 <img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code1.png" width="800" heigh="800">
 
-<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code2.png" width="800" heigh="800>
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code2.png" width="800" heigh="800">
 
-<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code3.png" width="800" heigh="800>
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code3.png" width="800" heigh="800">
 
 **Output**
 
-<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out1.png" width="300" heigh="300">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out1.png" width="250" heigh="250">
 
-<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out2.png" width="300" heigh="300">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out2.png" width="250" heigh="250">
 
-<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out3.png" width="300" heigh="300">
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out3.png" width="250" heigh="250">
 
