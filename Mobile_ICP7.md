@@ -11,10 +11,12 @@ All images in the Documentation folder https://github.com/JakeACross/WebMobile-2
 1. Download the sample codes
 
 2. Add permissions for internet and reading calendar
-SSS
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/permission.png">
 
 3. Add a button on 'activity_alert_details.xml file' and create class for onClick
-SSS
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/new_button.png">
 
 4. Create a new activity 'CalendarActivity'
 
@@ -40,6 +42,17 @@ SSS
 
 **Codes**
 
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code1.png" width="800" heigh="800">
 
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code2.png" width="800" heigh="800>
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/code3.png" width="800" heigh="800>
 
 **Output**
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out1.png" width="300" heigh="300">
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out2.png" width="300" heigh="300">
+
+<img src="https://github.com/JakeACross/WebMobile-2020Fall/blob/master/2020Fall-Mobile/Mobile_Lesson7/Documentation/out3.png" width="300" heigh="300">
+
